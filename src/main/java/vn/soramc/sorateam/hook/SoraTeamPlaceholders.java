@@ -88,6 +88,7 @@ public class SoraTeamPlaceholders extends PlaceholderExpansion {
 
         return switch (key) {
             case "name" -> team.getName();
+            case "formatname" -> team.getName();
             case "level" -> String.valueOf(team.getLevel());
             case "rank" -> ms != null ? ms.getRank().displayName() : "";
             case "members_online" -> String.valueOf(plugin.getTeamManager().countOnlineMembers(team));
