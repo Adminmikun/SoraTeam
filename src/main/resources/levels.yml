@@ -1,0 +1,358 @@
+# Lộ trình nâng cấp Bang Hội SoraTeam (Lv.1 -> Lv.10)
+# Chỉ hiện các nút GUI tương ứng sau khi Bang đã mở khóa cấp đó!
+levels:
+  1:
+    name: "&a&lCẤP 1 &8- &fKhởi Nguyên"
+    max-members: 5
+    max-warps: 0
+    max-allies: 0
+    max-claims: 0
+    max-vault-pages: 0
+    daily-quest-slots: 0
+    armor-trim-tier: 0
+    unlocks:
+      home: false
+      warp: false
+      claim: false
+      ally: false
+      bank-log: false
+      quests: false
+      armor-trim: false
+      vault: false
+      vault-perms: false
+      featured-recruit: false
+    requirements:
+      money: 0
+      coin: 0
+      items: {}
+    lore:
+      - "&7Chi phí tạo bang: &e1,000,000$"
+      - ""
+      - "&a&lQUYỀN LỢI MỞ KHÓA:"
+      - " &8▸ &fSĩ số tối đa: &a5 thành viên"
+      - " &8▸ &fMở &eChat Bang &f(/team chat | /banghoi chat)"
+      - " &8▸ &fTuyển quân (Tự động / Duyệt tay / Vào Nhanh)"
+      - " &8▸ &fQuỹ Bang, Hồ sơ Thành viên & Đua Top 5 bảng"
+      - " &8▸ &fPvP nội bộ (GUI) & Tham gia &c/teamchien"
+      - " &8▸ &7(Chưa mở khóa Kho Bang PV Chung)"
+
+  2:
+    name: "&a&lCẤP 2 &8- &fĐịnh Cư"
+    max-members: 7
+    max-warps: 0
+    max-allies: 0
+    max-claims: 0
+    max-vault-pages: 0
+    daily-quest-slots: 2
+    armor-trim-tier: 0
+    unlocks:
+      home: true
+      warp: false
+      claim: false
+      ally: false
+      bank-log: false
+      quests: true
+      armor-trim: false
+      vault: false
+      vault-perms: false
+      featured-recruit: false
+    requirements:
+      money: 500000
+      coin: 0
+      items:
+        BREAD: 256
+        BAKED_POTATO: 256
+    lore:
+      - "&7Nguyên liệu: &e500,000$ &7+ &fĐồ ăn cơ bản"
+      - ""
+      - "&a&lQUYỀN LỢI MỞ KHÓA MỚI:"
+      - " &8▸ &fSĩ số tối đa: &a7 thành viên"
+      - " &8▸ &fMở nút &bNhà Bang (Home Bang)"
+      - " &8▸ &fMở &eNhiệm Vụ Bang Hàng Ngày &7(2 nhiệm vụ/ngày)"
+
+  3:
+    name: "&a&lCẤP 3 &8- &fMở Rộng"
+    max-members: 10
+    max-warps: 1
+    max-allies: 0
+    max-claims: 4
+    max-vault-pages: 0
+    daily-quest-slots: 2
+    armor-trim-tier: 0
+    unlocks:
+      home: true
+      warp: true
+      claim: true
+      ally: false
+      bank-log: false
+      quests: true
+      armor-trim: false
+      vault: false
+      vault-perms: false
+      featured-recruit: false
+    requirements:
+      money: 1200000
+      coin: 0
+      items:
+        COOKED_BEEF: 256
+        COOKED_PORKCHOP: 256
+    lore:
+      - "&7Nguyên liệu: &e1,200,000$ &7+ &fĐồ ăn chế biến"
+      - ""
+      - "&a&lQUYỀN LỢI MỞ KHÓA MỚI:"
+      - " &8▸ &fSĩ số tối đa: &a10 thành viên"
+      - " &8▸ &fMở nút &dWarp Bang &7(Tối đa 1 điểm)"
+      - " &8▸ &fMở &aĐất Bang (Team Claim) &7(Tối đa 4 Chunk liền kề)"
+      - " &8▸ &fMở &eNhiệm Vụ Bang Hàng Tuần"
+
+  4:
+    name: "&2&lCẤP 4 &8- &fThịnh Vượng"
+    max-members: 12
+    max-warps: 1
+    max-allies: 2
+    max-claims: 6
+    max-vault-pages: 0
+    daily-quest-slots: 2
+    armor-trim-tier: 0
+    unlocks:
+      home: true
+      warp: true
+      claim: true
+      ally: true
+      bank-log: true
+      quests: true
+      armor-trim: false
+      vault: false
+      vault-perms: false
+      featured-recruit: false
+    requirements:
+      money: 2500000
+      coin: 0
+      items:
+        GOLDEN_CARROT: 256
+        HAY_BLOCK: 128
+    lore:
+      - "&7Nguyên liệu: &e2,500,000$ &7+ &fNông sản & Đồ ăn cao cấp"
+      - ""
+      - "&a&lQUYỀN LỢI MỞ KHÓA MỚI:"
+      - " &8▸ &fSĩ số tối đa: &a12 thành viên"
+      - " &8▸ &fMở nút &bLiên Minh Bang &7(Tối đa 2 đồng minh)"
+      - " &8▸ &fMở &eNhật Ký Quỹ Bang &7(30 giao dịch gần nhất)"
+      - " &8▸ &fMở rộng Đất Bang: &a6 Chunk"
+
+  5:
+    name: "&b&lCẤP 5 &8- &fĐoàn Kết"
+    max-members: 15
+    max-warps: 2
+    max-allies: 2
+    max-claims: 9
+    max-vault-pages: 0
+    daily-quest-slots: 2
+    armor-trim-tier: 1
+    unlocks:
+      home: true
+      warp: true
+      claim: true
+      ally: true
+      bank-log: true
+      quests: true
+      armor-trim: true
+      vault: false
+      vault-perms: false
+      featured-recruit: true
+    requirements:
+      money: 4000000
+      coin: 0
+      items:
+        GOLDEN_CARROT: 384
+        PUMPKIN_PIE: 256
+        CAKE: 32
+    lore:
+      - "&7Nguyên liệu: &e4,000,000$ &7+ &fĐồ ăn cao cấp"
+      - ""
+      - "&a&lQUYỀN LỢI MỞ KHÓA MỚI:"
+      - " &8▸ &fSĩ số tối đa: &a15 thành viên"
+      - " &8▸ &fMở &dTrang Trí Giáp Bang Chung &7(Bộ Trim cơ bản)"
+      - " &8▸ &fTăng Warp Bang lên &d2 điểm &7| Đất Bang: &a9 Chunk"
+      - " &8▸ &fMở &eĐăng Tin Chiêu Mộ Nổi Bật &f(Chat thế giới)"
+      - " &8▸ &7(Bước đệm cuối trước mốc mở Kho Bang Lv.6)"
+
+  6:
+    name: "&6&lCẤP 6 &8- &eĐột Phá &8(&6Mốc Kho Bang&8)"
+    max-members: 18
+    max-warps: 2
+    max-allies: 3
+    max-claims: 12
+    max-vault-pages: 1
+    daily-quest-slots: 2
+    armor-trim-tier: 1
+    unlocks:
+      home: true
+      warp: true
+      claim: true
+      ally: true
+      bank-log: true
+      quests: true
+      armor-trim: true
+      vault: true
+      vault-perms: true
+      featured-recruit: true
+    requirements:
+      money: 6000000
+      coin: 10
+      items:
+        DIAMOND_PICKAXE: 4
+        DIAMOND_CHESTPLATE: 4
+    lore:
+      - "&7Nguyên liệu: &e6,000,000$ &7+ &610 Coin &7+ &bCông cụ/Giáp Kim Cương"
+      - ""
+      - "&6&lQUYỀN LỢI MỞ KHÓA MỚI:"
+      - " &8▸ &fSĩ số tối đa: &a18 thành viên"
+      - " &8▸ &6&lMỞ KHÓA KHO BANG (PV CHUNG) &8- &eTrang 1 (54 slot)"
+      - " &8▸ &fMở &ePhân Quyền Từng Trang Kho &f& &eNhật Ký Kho Bang"
+      - " &8▸ &fMở rộng Đất Bang: &a12 Chunk"
+
+  7:
+    name: "&6&lCẤP 7 &8- &eHùng Mạnh"
+    max-members: 22
+    max-warps: 3
+    max-allies: 3
+    max-claims: 15
+    max-vault-pages: 2
+    daily-quest-slots: 3
+    armor-trim-tier: 1
+    unlocks:
+      home: true
+      warp: true
+      claim: true
+      ally: true
+      bank-log: true
+      quests: true
+      armor-trim: true
+      vault: true
+      vault-perms: true
+      featured-recruit: true
+    requirements:
+      money: 9000000
+      coin: 15
+      items:
+        DIAMOND_SWORD: 6
+        DIAMOND_LEGGINGS: 6
+        NETHERITE_INGOT: 4
+    lore:
+      - "&7Nguyên liệu: &e9,000,000$ &7+ &615 Coin &7+ &bGiáp Kim Cương / Phôi Netherite"
+      - ""
+      - "&6&lQUYỀN LỢI MỞ KHÓA MỚI:"
+      - " &8▸ &fSĩ số tối đa: &a22 thành viên"
+      - " &8▸ &6Mở khóa trần Kho Bang (PV Chung) &eTrang 2 &7(108 slot)"
+      - " &8▸ &fTăng Warp Bang lên &d3 điểm &7| Đất Bang: &a15 Chunk"
+      - " &8▸ &fTăng Nhiệm Vụ Ngày lên &e3 nhiệm vụ/ngày"
+
+  8:
+    name: "&c&lCẤP 8 &8- &eTinh Hoa"
+    max-members: 26
+    max-warps: 4
+    max-allies: 3
+    max-claims: 18
+    max-vault-pages: 3
+    daily-quest-slots: 3
+    armor-trim-tier: 2
+    unlocks:
+      home: true
+      warp: true
+      claim: true
+      ally: true
+      bank-log: true
+      quests: true
+      armor-trim: true
+      vault: true
+      vault-perms: true
+      featured-recruit: true
+    requirements:
+      money: 13000000
+      coin: 20
+      items:
+        NETHERITE_PICKAXE: 2
+        NETHERITE_SWORD: 2
+        DIAMOND_HELMET: 8
+    lore:
+      - "&7Nguyên liệu: &e13,000,000$ &7+ &620 Coin &7+ &8Công cụ Netherite"
+      - ""
+      - "&6&lQUYỀN LỢI MỞ KHÓA MỚI:"
+      - " &8▸ &fSĩ số tối đa: &a26 thành viên"
+      - " &8▸ &6Mở khóa trần Kho Bang (PV Chung) &eTrang 3 &7(162 slot)"
+      - " &8▸ &fMở khóa &dBộ Hoa Văn Giáp Bang Hiếm &7(Vex, Spire, Ward)"
+      - " &8▸ &fTăng Warp Bang lên &d4 điểm &7| Đất Bang: &a18 Chunk"
+
+  9:
+    name: "&c&lCẤP 9 &8- &6Bá Chủ"
+    max-members: 32
+    max-warps: 4
+    max-allies: 4
+    max-claims: 22
+    max-vault-pages: 4
+    daily-quest-slots: 3
+    armor-trim-tier: 2
+    unlocks:
+      home: true
+      warp: true
+      claim: true
+      ally: true
+      bank-log: true
+      quests: true
+      armor-trim: true
+      vault: true
+      vault-perms: true
+      featured-recruit: true
+    requirements:
+      money: 18000000
+      coin: 30
+      items:
+        NETHERITE_PICKAXE: 4
+        NETHERITE_AXE: 4
+        NETHERITE_SHOVEL: 4
+    lore:
+      - "&7Nguyên liệu: &e18,000,000$ &7+ &630 Coin &7+ &8Full Công cụ Netherite"
+      - ""
+      - "&6&lQUYỀN LỢI MỞ KHÓA MỚI:"
+      - " &8▸ &fSĩ số tối đa: &a32 thành viên"
+      - " &8▸ &6Mở khóa trần Kho Bang (PV Chung) &eTrang 4 &7(216 slot)"
+      - " &8▸ &fTăng Liên Minh lên &b4 đồng minh &7| Đất Bang: &a22 Chunk"
+      - " &8▸ &fGiảm 25% thời gian chờ đăng tin chiêu mộ"
+
+  10:
+    name: "&4&lCẤP 10 &8- &6&lHuyền Thoại"
+    max-members: 40
+    max-warps: 5
+    max-allies: 5
+    max-claims: 25
+    max-vault-pages: 6
+    daily-quest-slots: 4
+    armor-trim-tier: 3
+    unlocks:
+      home: true
+      warp: true
+      claim: true
+      ally: true
+      bank-log: true
+      quests: true
+      armor-trim: true
+      vault: true
+      vault-perms: true
+      featured-recruit: true
+    requirements:
+      money: 25000000
+      coin: 50
+      items:
+        NETHERITE_HELMET: 2
+        NETHERITE_CHESTPLATE: 2
+        NETHERITE_LEGGINGS: 2
+        NETHERITE_BOOTS: 2
+    lore:
+      - "&7Nguyên liệu: &e25,000,000$ &7+ &650 Coin &7+ &8Full Giáp Netherite"
+      - ""
+      - "&6&lQUYỀN LỢI TỐI ĐA:"
+      - " &8▸ &fSĩ số tối đa: &a40 thành viên"
+      - " &8▸ &6Mở khóa trần Kho Bang (PV Chung) &eTrang 5 & 6 &7(324 slot)"
+      - " &8▸ &fMở khóa &dHoa Văn Giáp Bang Đỉnh Cao &7(Silence, Rib, Wayfinder, Host, Flow, Bolt + Netherite/Resin)"
+      - " &8▸ &fTối đa &d5 Warp Bang &7| Đất Bang: &a25 Chunk"

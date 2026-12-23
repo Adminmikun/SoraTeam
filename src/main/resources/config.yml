@@ -1,0 +1,58 @@
+# Cấu hình lõi SoraTeam (SoraMC)
+timezone: "Asia/Ho_Chi_Minh"
+
+team:
+  create-cost-money: 1000000.0
+  rename-cost-money: 500000.0
+  rename-pay-from-bank: false
+  rename-cooldown-hours: 24
+  min-name-length: 3
+  max-name-length: 16
+  name-regex: "^[a-zA-Z0-9_]+$"
+  prohibited-names:
+    - "admin"
+    - "owner"
+    - "staff"
+    - "helper"
+    - "mod"
+    - "soramc"
+    - "system"
+
+contribution:
+  # Bảo vệ chống nộp nhầm đồ VIP / đồ hư hỏng
+  min-durability-percent: 100
+  allow-enchanted-items: false
+  allow-custom-pdc-items: false
+
+vault:
+  # Kiểu mở rộng PV chung từ Lv.6:
+  # true = phải bấm mua từng trang PV mới bằng Coin (mặc định 10 Coin/trang, giới hạn theo cấp)
+  # false = lên cấp tự mở trang luôn
+  separate-page-unlock: true
+  unlock-page-coin-cost: 10
+  auto-save-interval-seconds: 30
+  max-audit-entries: 30
+
+recruitment:
+  broadcast-cooldown-seconds: 900
+  broadcast-cost-money: 10000.0
+  request-expire-days: 7
+
+claim:
+  require-connected-chunks: true
+  allowed-worlds:
+    - "world"
+  allow-hoppers-and-allays: true
+  block-outside-pistons-and-liquids: true
+
+armor-trim:
+  apply-cost-money: 0.0
+  skip-sorapass-items: true
+  protected-pdc-namespaces:
+    - "sorapass"
+
+discord:
+  webhook-url: ""
+  announce-create: true
+  announce-levelup: true
+  announce-war-result: true

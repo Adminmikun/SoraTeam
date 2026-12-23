@@ -1,0 +1,36 @@
+# Cấu hình hệ thống Đua Top (Xây Dựng - Chăn Nuôi - Kinh Tế - Chiến)
+leaderboard-refresh-seconds: 60
+flush-interval-seconds: 30
+
+weights:
+  building: 1.0
+  farming: 1.2
+  economy: 1.0
+  war: 1.5
+  level-bonus: 500.0
+
+daily-caps-per-member:
+  building: 500
+  farming: 500
+
+points:
+  building-per-valid-block: 1
+  farming-harvest-mature-crop: 2
+  farming-breed-animal: 5
+  farming-shear-sheep: 2
+  farming-catch-fish: 4
+  economy-per-100k-money: 10
+  economy-per-coin: 50
+  economy-per-item-unit: 2
+
+building-blacklist:
+  - "DIRT"
+  - "COARSE_DIRT"
+  - "COBBLESTONE"
+  - "SAND"
+  - "RED_SAND"
+  - "GRAVEL"
+  - "SCAFFOLDING"
+  - "NETHERRACK"
+  - "TORCH"
+  - "WALL_TORCH"

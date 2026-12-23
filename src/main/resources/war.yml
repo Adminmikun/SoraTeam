@@ -1,0 +1,36 @@
+# Cấu hình hệ thống Team Chiến ghép trận (/teamchien)
+war:
+  world: "world"
+  min-roster-size: 2
+  max-roster-diff: 1
+  prep-seconds: 600
+  presearch-before-start-seconds: 60
+  match-duration-seconds: 900
+  arena-radius-blocks: 150
+  spawn-separation-blocks: 90
+  rtp-min-coord: -9000
+  rtp-max-coord: 9000
+  rtp-spawn-safe-radius: 500
+  keep-inventory-in-war: true
+  disable-fly: true
+  disable-elytra: true
+  combat-log-grace-seconds: 20
+  rematch-cooldown-minutes: 60
+  max-scored-kills-same-target: 3
+  blocked-commands:
+    - "spawn"
+    - "home"
+    - "sethome"
+    - "warp"
+    - "tpa"
+    - "tpahere"
+    - "rtp"
+    - "back"
+    - "fly"
+  scoring:
+    base-kill-points: 25
+    bounty-per-streak: 10
+    damage-per-10-hp: 2
+    assist-points: 8
+    win-team-bonus: 150
+    mvp-bonus: 50

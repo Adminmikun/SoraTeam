@@ -1,0 +1,109 @@
+name: SoraTeam
+version: '${project.version}'
+main: vn.soramc.sorateam.SoraTeamPlugin
+api-version: '26.2'
+author: SoraMC
+description: Hệ thống Bang Hội / Team chuẩn Java + Bedrock cho SoraMC (Leaf/Paper 26.2)
+softdepend:
+  - Vault
+  - PlayerPoints
+  - PlaceholderAPI
+  - GriefPrevention
+  - PvPManager
+
+commands:
+  team:
+    description: Mở GUI hoặc dùng lệnh Bang Hội SoraTeam
+    usage: /team [lệnh]
+    aliases: [banghoi, bh, sorateam]
+    permission: sorateam.player.gui
+  teamchien:
+    description: Tham gia hàng chờ ghép trận Team Chiến PvP
+    usage: /teamchien [timtran|huy|thamgia|lichsu]
+    aliases: [bhchien]
+    permission: sorateam.player.war
+  teamadmin:
+    description: Lệnh quản trị SoraTeam (chỉ dành cho Admin/Staff)
+    usage: /teamadmin <reload|info|setlevel|disband|vault|chatspy|migrate>
+    aliases: [bhadmin, sorateamadmin]
+
+permissions:
+  sorateam.player.default:
+    description: Nhóm quyền cơ bản cho mọi người chơi (không lẫn quyền admin)
+    default: true
+    children:
+      sorateam.player.gui: true
+      sorateam.player.create: true
+      sorateam.player.join: true
+      sorateam.player.leave: true
+      sorateam.player.invite: true
+      sorateam.player.chat: true
+      sorateam.player.home: true
+      sorateam.player.sethome: true
+      sorateam.player.warp: true
+      sorateam.player.setwarp: true
+      sorateam.player.bank.deposit: true
+      sorateam.player.bank.withdraw: true
+      sorateam.player.contribute: true
+      sorateam.player.vault: true
+      sorateam.player.claim: true
+      sorateam.player.rename: true
+      sorateam.player.recruit.broadcast: true
+      sorateam.player.war: true
+      sorateam.player.trim: true
+
+  sorateam.player.gui: { default: true }
+  sorateam.player.create: { default: true }
+  sorateam.player.join: { default: true }
+  sorateam.player.leave: { default: true }
+  sorateam.player.invite: { default: true }
+  sorateam.player.chat: { default: true }
+  sorateam.player.home: { default: true }
+  sorateam.player.sethome: { default: true }
+  sorateam.player.warp: { default: true }
+  sorateam.player.setwarp: { default: true }
+  sorateam.player.bank.deposit: { default: true }
+  sorateam.player.bank.withdraw: { default: true }
+  sorateam.player.contribute: { default: true }
+  sorateam.player.vault: { default: true }
+  sorateam.player.claim: { default: true }
+  sorateam.player.rename: { default: true }
+  sorateam.player.recruit.broadcast: { default: true }
+  sorateam.player.war: { default: true }
+  sorateam.player.trim: { default: true }
+
+  sorateam.staff.default:
+    description: Quyền chỉ xem (Read-Only) dành cho Helper / Staff
+    default: false
+    children:
+      sorateam.staff.info: true
+      sorateam.staff.vault.view: true
+      sorateam.staff.chatspy: true
+
+  sorateam.staff.info: { default: false }
+  sorateam.staff.vault.view: { default: false }
+  sorateam.staff.chatspy: { default: false }
+
+  sorateam.admin.all:
+    description: Toàn bộ quyền quản trị SoraTeam
+    default: op
+    children:
+      sorateam.admin.use: true
+      sorateam.admin.reload: true
+      sorateam.admin.manage: true
+      sorateam.admin.vault.modify: true
+      sorateam.admin.migrate: true
+      sorateam.staff.default: true
+
+  sorateam.admin.use: { default: op }
+  sorateam.admin.reload: { default: op }
+  sorateam.admin.manage: { default: op }
+  sorateam.admin.vault.modify: { default: op }
+  sorateam.admin.migrate: { default: op }
+
+  sorateam.bypass.claim:
+    description: Bỏ qua bảo vệ Đất Bang (chỉ bật khi cần)
+    default: false
+  sorateam.bypass.cooldown:
+    description: Bỏ qua cooldown đổi tên / chiêu mộ
+    default: false
